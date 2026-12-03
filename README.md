@@ -23,8 +23,8 @@ Root & customize Google Play Games on PC Developer Emulator (GPGPCDE).
 - Windows admin account
 - Hardware virtualization must be turned on:
   - [Enable virtualization](https://support.microsoft.com/en-us/windows/enable-virtualization-on-windows-c5578302-6e43-4b4b-a449-8ced115f58e1)
-  - [Enable Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
-  - [Enable Hyper-V (CLI)](https://learn.microsoft.com/en-au/answers/questions/2083999/hyper-v-not-working#answer-1842490)
+  - [Enable Hyper-V (GUI)](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=gui&pivots=windows)
+  - [Enable Hyper-V (CLI)](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=powershell&pivots=windows)
 
 **Note**: more about these requirements, [read here](https://support.google.com/googleplay?p=eligibility_requirements).
 

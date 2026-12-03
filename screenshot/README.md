@@ -1,8 +1,8 @@
 # Screenshot
 
 Tested on: 
-- Google Play Games on PC Developer Emulator (GPGPCDE): [26.4.112.1](https://github.com/sekedus/omaha/blob/c7c6f7d684c38ec0a07abe1b90cdd9c0847d1f8c/data.json#L333) (Stable)
-- Magisk: [30.7](https://github.com/topjohnwu/Magisk/releases/tag/v30.7)
+- Google Play Games on PC Developer Emulator (GPGPCDE): [26.11.281.0](https://github.com/sekedus/omaha/blob/d399448/data.json#L1028) (Stable)
+- Magisk: [31.1](https://github.com/topjohnwu/Magisk/releases/tag/v31.1)
 
 ㅤ
 <details>
@@ -15,26 +15,27 @@ adb shell "for pkg in \$(pm list packages -3 | cut -f 2 -d ':'); do echo -n \"\$
 ```
 
 ```sh
-com.xayah.databackup.foss 2.0.12
-com.aurora.store 4.8.1
+com.aurora.store 4.8.5
 com.dergoogler.mmrl v34296-release
 org.fossify.gallery 1.2.1
-com.topjohnwu.magisk 30.7
+com.topjohnwu.magisk 31.1
 ru.zdevs.zarchiver 1.0.10
 com.termux 0.118.3
 com.dogusumit.softkeys2 2.0
 ru.andr7e.deviceinfohw 5.25.0
-mark.via.gp 7.0.0
-com.livezen.retroshooting.free 3.3.8
-rk.android.app.shortcutmaker 4.2.4
-io.github.muntashirakon.AppManager 4.0.5
-com.socialnmobile.dictapps.notepad.color.note 4.8.2
+com.bq.c.tmnrsup 384.2
+mark.via.gp 7.5.0
+rk.android.app.shortcutmaker 5.0.7
+com.machiav3lli.backup 8.4.0-1
+com.appcluster.longsnap_auto_scroll_screenshot 1.1
+com.socialnmobile.dictapps.notepad.color.note 4.9.4
 dev.ukanth.ufirewall 3.6.1
+com.pilmog.skyforce 1.4
 org.adaway 6.1.4
-com.amaze.filemanager 3.10
-com.tafayor.killall 1.57.5
+com.amaze.filemanager 3.11.5
+com.tafayor.killall 1.58.0
 app.lawnchair 14.Beta 3
-com.anu.developers3k.rootchecker 1.9.0
+com.anu.developers3k.rootchecker 3.1.0
 ```
 </details>
 

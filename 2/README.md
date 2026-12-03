@@ -46,8 +46,8 @@ Root Google Play Games on PC Developer Emulator (GPGPCDE) with Magisk.
 - Windows admin account
 - Hardware virtualization must be turned on:
   - [Enable virtualization](https://support.microsoft.com/en-us/windows/enable-virtualization-on-windows-c5578302-6e43-4b4b-a449-8ced115f58e1)
-  - [Enable Hyper-V](https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v)
-  - [Enable Hyper-V (CLI)](https://learn.microsoft.com/en-au/answers/questions/2083999/hyper-v-not-working#answer-1842490)
+  - [Enable Hyper-V (GUI)](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=gui&pivots=windows)
+  - [Enable Hyper-V (CLI)](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=powershell&pivots=windows)
 
 **Note**: more about these requirements, [read here](https://support.google.com/googleplay?p=eligibility_requirements).
 
@@ -223,14 +223,15 @@ Root Google Play Games on PC Developer Emulator (GPGPCDE) with Magisk.
 - [Lawnchair](https://github.com/LawnchairLauncher/lawnchair?tab=readme-ov-file)
 - [Device Info HW](https://play.google.com/store/apps/details?id=ru.andr7e.deviceinfohw)
 - [Shortcut Maker](https://play.google.com/store/apps/details?id=rk.android.app.shortcutmaker)
-- [Soft Keys 2](https://github.com/dogusumit/SoftKeys2-HomeBackButton?tab=readme-ov-file) or [Back Button](https://apkcombo.com/back-button/mavie.shadowsong.bb/)
+- [Soft Keys 2](https://github.com/dogusumit/SoftKeys2-HomeBackButton?tab=readme-ov-file) or [Back Button](https://apkpure.com/back-button/mavie.shadowsong.bb)
 - [KillApps](https://play.google.com/store/apps/details?id=com.tafayor.killall)
 - [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)
 - [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager?tab=readme-ov-file)
+- [Long Snap](https://play.google.com/store/apps/details?id=com.appcluster.longsnap_auto_scroll_screenshot)
 - [Fossify Gallery](https://github.com/FossifyOrg/Gallery?tab=readme-ov-file)
 - [Magisk Modules Repo Loader (MMRL)](https://github.com/DerGoogler/MMRL?tab=readme-ov-file)
 - [App Manager](https://github.com/MuntashirAkon/AppManager?tab=readme-ov-file)
-- [DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup?tab=readme-ov-file)
+- [Neo Backup](https://github.com/NeoApplications/neo-backup?tab=readme-ov-file) or [DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup?tab=readme-ov-file)
 - [Termux](https://github.com/termux/termux-app?tab=readme-ov-file)
 - [AFWall+](https://github.com/ukanth/afwall?tab=readme-ov-file)
 - [Game Guardian](https://gameguardian.net/download) - [Bypass SDK enforcement](https://gameguardian.net/forum/topic/38963-game-guardian-android-14/)
